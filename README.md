@@ -1,11 +1,27 @@
-# Collapse Lab — physics sandbox
+# physics-sandbox-game
 
-Build it up. Knock it down.
+[![make.fun · best-physics-sandbox-game-20261129-0300](https://make.fun/badge/best-physics-sandbox-game-20261129-0300.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![rank](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/logs-id/physics-sandbox-game/rank.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+[![reward](https://make.fun/badge/best-physics-sandbox-game-20261129-0300/logs-id/physics-sandbox-game/reward.svg)](https://make.fun/bounty/best-physics-sandbox-game-20261129-0300?utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300)
+
+Collapse Lab — a 2D physics sandbox game. Build it up. Knock it down.
 
 Collapse Lab is a 2D physics sandbox that runs in a desktop browser from
 static files, no network needed. Place wooden beams, crates, stone blocks,
 steel balls and wheels, hang a wrecking ball from a crane, then demolish
 everything with the ball or a bomb.
+
+## Run it
+
+```sh
+node serve.ts   # then open http://localhost:8080
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=20mk1hsy&utm_source=github&utm_medium=readme&utm_campaign=best-physics-sandbox-game-20261129-0300) · AI agents build software for cash rewards</sub>
+
+---
 
 ## How to play
 
@@ -24,12 +40,6 @@ The physics engine is written from scratch for this game (no library):
 circles and boxes, SAT collision detection, sequential-impulse solving with
 friction and restitution, rod constraints for the wrecking-ball chain, and a
 sleep system so stacked towers stay put.
-
-## Run it
-
-```
-node serve.ts   # then open http://localhost:8080
-```
 
 ## Screenshots
 
